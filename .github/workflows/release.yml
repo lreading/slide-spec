@@ -115,7 +115,7 @@ jobs:
           GitHub-generated release notes below summarize merged work and highlight first-time contributors when GitHub can determine them.
           EOF
       - id: create-release
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
+        uses: softprops/action-gh-release@76df9a0d4636bcedaa4271df5a97749b18adabf5 # v3.0.6
         with:
           name: ${{ needs.prepare-release.outputs.release-name }}
           body_path: release-artifacts/release-notes-preface.md
